@@ -1,1 +1,1 @@
-
+I’m Mohammed Faizan, a dedicated and motivated individual with a strong interest in technology and problem-solving. I enjoy working on projects that challenge my creativity and logical thinking. My goal is to build a successful career where I can use my skills to make a positive impact and keep learning throughout my journey.
